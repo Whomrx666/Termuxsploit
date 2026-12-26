@@ -1,9 +1,9 @@
 # TermuxSploit
-![TermuxSploit Banner](https://raw.githubusercontent.com/Whomrx666/TermuxSploit/main/termuxsploit_banner.png)
+![TermuxSploit Banner][termuxsploit.jpg]
 
 <p align="center">
-  <strong>Advanced Legal Exploitation Framework – 40+ Powerful Security Modules</strong><br>
-  <em>"Empower ethical hacking & cybersecurity automation with simplicity and depth." – Mr.X</em>
+  <strong>Advanced Legal Exploitation Framework â€“ 40+ Powerful Security Modules</strong><br>
+  <em>"Empower ethical hacking & cybersecurity automation with simplicity and depth." â€“ Mr.X</em>
 </p>
 
 ## Introduction
