@@ -1,5 +1,5 @@
 # TermuxSploit
-![TermuxSploit Banner][termuxsploit.jpg]
+![TermuxSploit Banner](termuxsploit.jpg)
 
 <p align="center">
   <strong>Advanced Legal Exploitation Framework – 40+ Powerful Security Modules</strong><br>
